@@ -15,7 +15,7 @@ export default function Home() {
           <div className="hero-copy-wrap">
             <p className="label">Growth &amp; performance marketing leader · Author</p>
             <h1 className="display h-xl">Growth strategy and performance marketing, built around business outcomes.</h1>
-            <p className="hero-copy">I lead growth and performance marketing at Pillar. Across my career at Amazon, Qubo and in multi-brand growth leadership, I have worked on acquisition, positioning, product marketing, lifecycle and measurement. I turn marketing problems into measurable commercial outcomes.</p>
+            <p className="hero-copy">I help founders, CEOs and business leaders solve complex marketing and growth challenges. With over 11 years of experience across growth strategy, performance marketing, brand positioning, product marketing and customer lifecycle, I bring a commercially focused approach to building sustainable, measurable business growth.</p>
             <div className="actions">
               <a className="button" href="#booking">Start with the problem <ArrowUpRight size={16} /></a>
               <Link className="button alt" href="/book"><BookOpen size={16} /> Read The Sovereign Brand</Link>
@@ -44,7 +44,7 @@ export default function Home() {
         <div className="container">
           <div className="section-head section-head--split">
             <div><p className="label">Proof of work</p><h2 className="display h-lg">The work matters more than the title.</h2></div>
-            <p>Selected experience spans Amazon, connected consumer products and current cross-brand growth operations. Each example separates measured outcomes from ongoing work.</p>
+            <p>Selected experience spans Amazon, connected consumer products and cross-brand growth strategy. Each example separates measured outcomes from illustrative approaches.</p>
           </div>
           <div className="proof-grid">
             <div className="proof-big">
@@ -66,8 +66,8 @@ export default function Home() {
       <section className="surface-pearl screen" id="growth-systems">
         <div className="container">
           <div className="section-head section-head--split">
-            <div><p className="label">Current work · Growth leadership</p><h2 className="display h-lg">Build the system behind growth.</h2></div>
-            <p>In my current role at Pillar, I bring together paid acquisition, lifecycle, measurement, ecommerce, experimentation and cross-functional execution. The objective is to make growth decisions repeatable, not dependent on isolated channel reports.</p>
+            <div><p className="label">Growth strategy · Operating systems</p><h2 className="display h-lg">Build the system behind growth.</h2></div>
+            <p>My approach brings together paid acquisition, lifecycle, measurement, ecommerce, experimentation and cross-functional execution. The objective is to make growth decisions repeatable, not dependent on isolated channel reports.</p>
           </div>
           <div className="proof-grid">
             <div className="proof-big">
