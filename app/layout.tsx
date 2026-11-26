@@ -12,7 +12,7 @@ import Analytics from '../components/Analytics';
 export const metadata: Metadata = {
   metadataBase: new URL('https://siddharthbhattacharjee.in'),
   title: { default: 'Siddharth Bhattacharjee | Growth & Performance Marketing Consultant', template: '%s | Siddharth Bhattacharjee' },
-  description: 'Growth and performance marketing consultant, author and strategist with 11+ years of experience. Acquisition, lifecycle, attribution, ecommerce and marketing operating systems.',
+  description: 'Growth and performance marketing consultant, author and strategist with 13+ years of experience. Acquisition, lifecycle, attribution, ecommerce and marketing operating systems.',
   keywords: ['marketing consultant India','growth marketing consultant','B2B marketing consultant','fractional marketing leader','performance marketing leader','marketing operating system','brand positioning consultant','product marketing consultant','Siddharth Bhattacharjee'],
   alternates: { canonical: 'https://siddharthbhattacharjee.in' },
   openGraph: { title: 'Siddharth Bhattacharjee | Marketing Consultant', description: 'Find the growth problem that is costing you the most - then fix it.', url: 'https://siddharthbhattacharjee.in', siteName: 'Siddharth Bhattacharjee', type: 'website', images: ['/siddharth-bhattacharjee.jpg'] },
