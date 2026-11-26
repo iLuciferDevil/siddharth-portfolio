@@ -15,13 +15,13 @@ export default function Home() {
           <div className="hero-copy-wrap">
             <p className="label">Growth &amp; performance marketing leader · Author</p>
             <h1 className="display h-xl">Growth strategy and performance marketing, built around business outcomes.</h1>
-            <p className="hero-copy">I help founders, CEOs and business leaders solve complex marketing and growth challenges. With over 11 years of experience across growth strategy, performance marketing, brand positioning, product marketing and customer lifecycle, I bring a commercially focused approach to building sustainable, measurable business growth.</p>
+            <p className="hero-copy">I help founders, CEOs and business leaders solve complex marketing and growth challenges. With over 13 years of experience across growth strategy, performance marketing, brand positioning, product marketing and customer lifecycle, I bring a commercially focused approach to building sustainable, measurable business growth.</p>
             <div className="actions">
               <a className="button" href="#booking">Start with the problem <ArrowUpRight size={16} /></a>
               <Link className="button alt" href="/book"><BookOpen size={16} /> Read The Sovereign Brand</Link>
             </div>
             <div className="hero-proof">
-              <span><b>11+ yrs</b>Marketing across fintech, commerce, entertainment, ecommerce and B2B tech</span>
+              <span><b>13+ yrs</b>Marketing across fintech, commerce, entertainment, ecommerce and B2B tech</span>
               <span><b>+173%</b>Streamer DAU growth on a documented programme</span>
               <span><b>5+ launches</b>Products launched across payments, travel, entertainment and mobility</span>
             </div>
