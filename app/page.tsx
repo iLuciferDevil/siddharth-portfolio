@@ -13,9 +13,9 @@ export default function Home() {
       <section className="surface-ink screen home-hero">
         <div className="container hero">
           <div className="hero-copy-wrap">
-            <p className="label">Marketing consultant · B2B and B2C</p>
-            <h1 className="display h-xl">Marketing has to do a job.</h1>
-            <p className="hero-copy">If the team is busy but growth is not moving, I help find out why. I work with founders, CEOs and marketing leaders on strategy, growth, positioning, product marketing and retention, then turn the diagnosis into work the team can use.</p>
+            <p className="label">Growth &amp; performance marketing leader · Author</p>
+            <h1 className="display h-xl">Growth strategy and performance marketing, built around business outcomes.</h1>
+            <p className="hero-copy">I lead growth and performance marketing at Pillar. Across my career at Amazon, Qubo and in multi-brand growth leadership, I have worked on acquisition, positioning, product marketing, lifecycle and measurement. I turn marketing problems into measurable commercial outcomes.</p>
             <div className="actions">
               <a className="button" href="#booking">Start with the problem <ArrowUpRight size={16} /></a>
               <Link className="button alt" href="/book"><BookOpen size={16} /> Read The Sovereign Brand</Link>
@@ -26,7 +26,7 @@ export default function Home() {
               <span><b>5+ launches</b>Products launched across payments, travel, entertainment and mobility</span>
             </div>
           </div>
-          <div className="portrait-wrap"><div className="portrait-frame"><Image src="/siddharth-bhattacharjee.jpg" alt="Siddharth Bhattacharjee, marketing consultant" width={1360} height={1700} priority className="portrait" /></div></div>
+          <div className="portrait-wrap"><div className="portrait-frame"><Image src="/siddharth-bhattacharjee.jpg" alt="Siddharth Bhattacharjee, growth and performance marketing leader and author" width={1360} height={1700} priority className="portrait" /></div></div>
         </div>
       </section>
 
@@ -67,13 +67,13 @@ export default function Home() {
         <div className="container">
           <div className="section-head section-head--split">
             <div><p className="label">Current work · Growth leadership</p><h2 className="display h-lg">Build the system behind growth.</h2></div>
-            <p>My recent work brings together paid acquisition, lifecycle, measurement, ecommerce, experimentation and cross-functional execution. The objective is to make growth decisions repeatable, not dependent on isolated channel reports.</p>
+            <p>In my current role at Pillar, I bring together paid acquisition, lifecycle, measurement, ecommerce, experimentation and cross-functional execution. The objective is to make growth decisions repeatable, not dependent on isolated channel reports.</p>
           </div>
           <div className="proof-grid">
             <div className="proof-big">
               <div className="num">Operating model · Multi-brand portfolio</div>
               <h3>From scattered reports to a Growth OS.</h3>
-              <p>Developing shared campaign standards, decision cadences, creative briefs and performance dashboards that connect commercial goals with channel-level decisions. Work includes coordinating media, analytics, lifecycle and creative execution across multiple consumer brands.</p>
+              <p>Developing quarterly growth plans, shared campaign standards, decision cadences, structured creative briefs and performance dashboards that connect commercial goals with channel-level decisions. Work includes coordinating media, analytics, lifecycle and creative execution across multiple consumer brands.</p>
               <Link href="/case-studies/growth-operating-system">How the growth operating system works <ArrowUpRight size={15} /></Link>
             </div>
             <div className="proof-list">
