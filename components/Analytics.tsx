@@ -47,14 +47,12 @@ export default function Analytics() {
 
       if (href.includes('gumroad.com') || href.includes('amazon.')) {
         const eventName = href.includes('gumroad.com') ? 'book_gumroad_click' : 'book_amazon_click';
-        event.preventDefault();
+        // Keep native link navigation independent of the analytics tag.
         window.gtag?.('event', eventName, {
           destination: href,
           link_text: text,
           book: 'the_sovereign_brand',
           transport_type: 'beacon',
-          event_callback: () => window.open(href, '_blank', 'noopener,noreferrer'),
-          event_timeout: 1500,
         });
       } else if (href.startsWith('#booking')) {
         track('booking_start', { link_text: text });
