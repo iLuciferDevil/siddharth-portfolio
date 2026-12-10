@@ -4,7 +4,7 @@ import ResourceGate from '../../../components/ResourceGate';
 import {resources,getResource} from '../../../lib/resources';
 
 export async function generateStaticParams(){return resources.map(r=>({slug:r.slug}));}
-export async function generateMetadata({params}:{params:Promise<{slug:string}>}){const {slug}=await params;const r=getResource(slug);return {title:`${r?.title||'Marketing Resource'} | Siddharth Bhattacharjee`,description:r?.description};}
+export async function generateMetadata({params}:{params:Promise<{slug:string}>}){const {slug}=await params;const r=getResource(slug);return {title:`${r?.title||'Marketing Resource'} | Siddharth Bhattacharjee`,description:r?.description,alternates:{canonical:`/resources/${slug}`}};}
 
 export default async function Resource({params}:{params:Promise<{slug:string}>}){
  const {slug}=await params;const r=getResource(slug);if(!r)return null;

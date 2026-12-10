@@ -1,9 +1,9 @@
 import Link from 'next/link';
 import {ArrowUpRight,CheckCircle2} from 'lucide-react';
 
-export const metadata={title:'About Siddharth Bhattacharjee',description:'Growth and performance marketing strategist, consultant and author with experience across Qubo (Hero Electronix), Amazon Pay, Amazon MX Player and multi-brand growth.',alternates:{canonical:'https://siddharthbhattacharjee.in/about'}};
+export const metadata={title:'About Siddharth Bhattacharjee',description:'Growth and performance marketing strategist, consultant and author with experience across Qubo (Hero Electronix), Amazon Pay, Amazon MX Player and multi-brand growth.',alternates:{canonical:'https://www.siddharthbhattacharjee.in/about'}};
 
-const profile={'@context':'https://schema.org','@type':'ProfilePage','mainEntity':{'@type':'Person','name':'Siddharth Bhattacharjee','url':'https://siddharthbhattacharjee.in/about','image':'https://siddharthbhattacharjee.in/siddharth-bhattacharjee.jpg','jobTitle':'Growth and Performance Marketing Leader','description':'Growth and performance marketing leader and author focused on acquisition, lifecycle, attribution, ecommerce, experimentation and marketing operating systems.','knowsAbout':['Marketing strategy','Growth marketing','Lifecycle marketing','Product marketing','Go-to-market strategy','Brand positioning','B2B demand generation','AI marketing']}};
+const profile={'@context':'https://schema.org','@type':'ProfilePage','mainEntity':{'@type':'Person','name':'Siddharth Bhattacharjee','url':'https://www.siddharthbhattacharjee.in/about','image':'https://www.siddharthbhattacharjee.in/siddharth-bhattacharjee.jpg','jobTitle':'Growth and Performance Marketing Leader','description':'Growth and performance marketing leader and author focused on acquisition, lifecycle, attribution, ecommerce, experimentation and marketing operating systems.','knowsAbout':['Marketing strategy','Growth marketing','Lifecycle marketing','Product marketing','Go-to-market strategy','Brand positioning','B2B demand generation','AI marketing']}};
 
 const capabilities=['Growth strategy and performance marketing','Product marketing and GTM','Lifecycle and CRM','Brand positioning','Measurement and attribution','Ecommerce conversion and experimentation','AI-enabled marketing operating systems'];
 
