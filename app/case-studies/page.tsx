@@ -3,7 +3,7 @@ import {ArrowUpRight} from 'lucide-react';
 import {caseStudies} from '../../lib/case-studies';
 import {caseStudyOverrides} from '../../lib/case-study-overrides';
 
-export const metadata={title:'Marketing Proof of Work',description:'First-hand marketing work from Amazon and selected strategy exercises showing how Siddharth Bhattacharjee diagnoses growth, lifecycle, product marketing, brand and demand problems.'};
+export const metadata={alternates:{canonical:'/case-studies'},title:'Marketing Proof of Work',description:'First-hand marketing work from Amazon and selected strategy exercises showing how Siddharth Bhattacharjee diagnoses growth, lifecycle, product marketing, brand and demand problems.'};
 
 function Card({c}:{c:(typeof caseStudies)[number]}){const override=caseStudyOverrides[c.slug]||{};return <Link className="case-card" href={`/case-studies/${c.slug}`}><div><span className="eyebrow">{c.category}</span><span className="case-type">{c.type==='Illustrative strategy'?'Strategy exercise':'First-hand'}</span></div><h2>{c.title}</h2><p>{c.summary}</p><strong>{override.proof||c.proof}</strong><span className="meta">Read the case <ArrowUpRight size={15}/></span></Link>}
 

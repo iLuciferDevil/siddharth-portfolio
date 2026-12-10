@@ -7,6 +7,8 @@ import { BOOK, CONTACT } from '../lib/links';
 
 const featured = posts.slice(0, 3);
 
+export const metadata = { alternates: { canonical: '/' } };
+
 export default function Home() {
   return (
     <main className="snap">

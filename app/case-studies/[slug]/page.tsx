@@ -5,7 +5,7 @@ import {caseStudyOverrides} from '../../../lib/case-study-overrides';
 import styles from '../case-study.module.css';
 
 export async function generateStaticParams(){return caseStudies.map(c=>({slug:c.slug}));}
-export async function generateMetadata({params}:{params:Promise<{slug:string}>}){const {slug}=await params;const c=caseStudies.find(x=>x.slug===slug);return {title:c?.title||'Case Study',description:c?.summary||'Marketing case study',alternates:{canonical:`https://siddharthbhattacharjee.in/case-studies/${slug}`}};}
+export async function generateMetadata({params}:{params:Promise<{slug:string}>}){const {slug}=await params;const c=caseStudies.find(x=>x.slug===slug);return {title:c?.title||'Case Study',description:c?.summary||'Marketing case study',alternates:{canonical:`https://www.siddharthbhattacharjee.in/case-studies/${slug}`}};}
 
 export default async function CaseStudy({params}:{params:Promise<{slug:string}>}){
  const {slug}=await params;const c=caseStudies.find(x=>x.slug===slug);if(!c)return null;
@@ -14,8 +14,8 @@ export default async function CaseStudy({params}:{params:Promise<{slug:string}>}
  const outcome=override.outcome||c.outcome;
  const caveat=override.caveat||c.caveat;
  const related=caseStudies.filter(x=>x.slug!==c.slug&&x.type===c.type).slice(0,3);
- const jsonLd={'@context':'https://schema.org','@type':'Article','headline':c.title,'description':c.summary,'author':{'@type':'Person','name':'Siddharth Bhattacharjee','url':'https://siddharthbhattacharjee.in/about'},'mainEntityOfPage':`https://siddharthbhattacharjee.in/case-studies/${c.slug}`,'about':c.category};
- const breadcrumb={'@context':'https://schema.org','@type':'BreadcrumbList','itemListElement':[{'@type':'ListItem',position:1,name:'Proof of work',item:'https://siddharthbhattacharjee.in/case-studies'},{'@type':'ListItem',position:2,name:c.title,item:`https://siddharthbhattacharjee.in/case-studies/${c.slug}`}]};
+ const jsonLd={'@context':'https://schema.org','@type':'Article','headline':c.title,'description':c.summary,'author':{'@type':'Person','name':'Siddharth Bhattacharjee','url':'https://www.siddharthbhattacharjee.in/about'},'mainEntityOfPage':`https://www.siddharthbhattacharjee.in/case-studies/${c.slug}`,'about':c.category};
+ const breadcrumb={'@context':'https://schema.org','@type':'BreadcrumbList','itemListElement':[{'@type':'ListItem',position:1,name:'Proof of work',item:'https://www.siddharthbhattacharjee.in/case-studies'},{'@type':'ListItem',position:2,name:c.title,item:`https://www.siddharthbhattacharjee.in/case-studies/${c.slug}`}]};
  return <main className="surface-pearl commercial-page">
   <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(jsonLd)}} />
   <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(breadcrumb)}} />

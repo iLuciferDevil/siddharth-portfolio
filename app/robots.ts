@@ -5,7 +5,7 @@ export default function robots(): MetadataRoute.Robots {
     rules: [
       { userAgent: '*', allow: '/', disallow: ['/dashboard', '/dashboard/'] },
     ],
-    sitemap: 'https://siddharthbhattacharjee.in/sitemap.xml',
-    host: 'https://siddharthbhattacharjee.in',
+    sitemap: 'https://www.siddharthbhattacharjee.in/sitemap.xml',
+    host: 'https://www.siddharthbhattacharjee.in',
   };
 }

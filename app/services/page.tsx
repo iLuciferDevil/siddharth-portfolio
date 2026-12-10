@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import {ArrowUpRight,Check} from 'lucide-react';
 
-export const metadata={title:'Marketing Consulting Services',description:'Strategy, growth, positioning, B2B demand, product marketing, GTM, CRM and fractional marketing advisory for founders and business leaders.',keywords:['marketing consultant India','marketing consultant Bangalore','B2B marketing consultant','growth marketing consultant','brand positioning consultant','product marketing consultant','GTM consultant','fractional marketing consultant']};
+export const metadata={alternates:{canonical:'/services'},title:'Marketing Consulting Services',description:'Strategy, growth, positioning, B2B demand, product marketing, GTM, CRM and fractional marketing advisory for founders and business leaders.',keywords:['marketing consultant India','marketing consultant Bangalore','B2B marketing consultant','growth marketing consultant','brand positioning consultant','product marketing consultant','GTM consultant','fractional marketing consultant']};
 
 const services=[
  {id:'diagnostic',eyebrow:'Start here',title:'Marketing Strategy Diagnostic',copy:'A focused 90-minute working session when growth feels stuck but the answer is not obvious. We diagnose the constraint before recommending a channel or campaign.',items:['Commercial and funnel diagnosis','Customer and positioning review','Evidence and data review','Prioritised growth hypotheses'],out:'A written diagnosis, priority list and practical next-step plan.'},
