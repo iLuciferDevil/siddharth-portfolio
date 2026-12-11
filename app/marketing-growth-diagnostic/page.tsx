@@ -1,6 +1,6 @@
 'use client';
 
-import {FormEvent, useEffect, useState} from 'react';
+import {FormEvent, useEffect, useRef, useState} from 'react';
 import {ArrowRight, Check, Clock3, ShieldCheck} from 'lucide-react';
 import {CONTACT} from '../../lib/links';
 import './diagnostic.css';
@@ -17,6 +17,9 @@ const reasons = [
 export default function MarketingGrowthDiagnosticPage() {
   const [submitted, setSubmitted] = useState(false);
   const [error, setError] = useState(false);
+  const [submitting, setSubmitting] = useState(false);
+  const submissionPending = useRef(false);
+  const submissionAccepted = useRef(false);
   const [formStarted, setFormStarted] = useState(false);
 
   useEffect(() => {
@@ -43,24 +46,50 @@ export default function MarketingGrowthDiagnosticPage() {
     window.trackMarketingEvent?.('diagnostic_form_start');
   }
 
-  function handleSubmit(e: FormEvent<HTMLFormElement>) {
+  async function handleSubmit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
     e.stopPropagation();
-    setError(false);
+    if (submissionPending.current || submissionAccepted.current) return;
+
     const form = e.currentTarget;
-    const eventId = `diagnostic_${Date.now()}_${Math.random().toString(36).slice(2)}`;
     const formData = new FormData(form);
     const email = String(formData.get('email') || '');
-    window.fbq?.('track', 'Lead', { content_name: 'Marketing Growth Diagnostic', value: 2500, currency: 'INR' }, { eventID: eventId });
-    window.trackMarketingEvent?.('marketing_growth_diagnostic_submit', { form_id: 'diagnostic-form' });
-    fetch('/api/meta-capi', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ event_name: 'Lead', event_id: eventId, event_source_url: window.location.href, email }) }).catch(() => undefined);
-    fetch(form.action, {method: 'POST', body: new FormData(form), headers: {'Accept': 'application/json'}})
-      .then((res) => {
-        if (!res.ok) throw new Error('Submission failed');
-        setSubmitted(true);
-        form.reset();
-      })
-      .catch(() => setError(true));
+    submissionPending.current = true;
+    setSubmitting(true);
+    setError(false);
+
+    try {
+      const response = await fetch(form.action, {
+        method: 'POST', body: formData, headers: { Accept: 'application/json' },
+      });
+      if (!response.ok) throw new Error('Submission failed');
+      const result = await response.json();
+      if (result?.success !== true && result?.success !== 'true') {
+        throw new Error('Submission was not accepted');
+      }
+    } catch {
+      setError(true);
+      return;
+    } finally {
+      submissionPending.current = false;
+      setSubmitting(false);
+    }
+
+    submissionAccepted.current = true;
+    setSubmitted(true);
+    form.reset();
+    const eventId = `diagnostic_${Date.now()}_${Math.random().toString(36).slice(2)}`;
+    // Tracking must not change the result shown after the provider accepts the form.
+    try {
+      window.fbq?.('track', 'Lead', { content_name: 'Marketing Growth Diagnostic', value: 2500, currency: 'INR' }, { eventID: eventId });
+    } catch {}
+    try {
+      window.trackMarketingEvent?.('marketing_growth_diagnostic_submit', { form_id: 'diagnostic-form' });
+    } catch {}
+    void fetch('/api/meta-capi', {
+      method: 'POST', headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ event_name: 'Lead', event_id: eventId, event_source_url: window.location.href, email }),
+    }).catch(() => undefined);
   }
 
   return (
@@ -81,7 +110,7 @@ export default function MarketingGrowthDiagnosticPage() {
             <p className="diagnostic-micro">No long-term commitment. No 40-page audit. No generic recommendations.</p>
           </div>
           <div className="diagnostic-proof">
-            <div className="diagnostic-proof-top"><span>Marketing experience</span><strong>11+ years</strong></div>
+            <div className="diagnostic-proof-top"><span>Marketing experience</span><strong>13+ years</strong></div>
             <div className="diagnostic-proof-top"><span>Amazon</span><strong>9 years</strong></div>
             <div className="diagnostic-proof-top"><span>Documented growth programme</span><strong>+173%</strong></div>
             <p>Experience across product marketing, growth, acquisition, brand, CRM, retention and entertainment.</p>
@@ -149,7 +178,9 @@ export default function MarketingGrowthDiagnosticPage() {
             <label>Work email<input type="email" name="email" required placeholder="you@company.com" /></label>
             <label>Company / website<input name="company" required placeholder="Company name or website" /></label>
             <label>What is stuck?<textarea name="message" required rows={5} placeholder="What are you trying to achieve, and what is getting in the way?" /></label>
-            <button className="diagnostic-button" type="submit">Apply for the ₹2,500 diagnostic <ArrowRight size={17}/></button>
+            <button className="diagnostic-button" type="submit" disabled={submitting || submitted}>
+              {submitting ? 'Sending your brief…' : submitted ? 'Brief submitted' : 'Apply for the ₹2,500 diagnostic'} <ArrowRight size={17}/>
+            </button>
             {submitted && <p className="diagnostic-success">Thanks. Your brief has been sent. I will review it and get back to you personally.</p>}
             {error && <p className="diagnostic-error">Something went wrong while sending the form. Please email {CONTACT.email} directly.</p>}
             <p className="diagnostic-form-note">Your information is used only to respond to this enquiry.</p>
