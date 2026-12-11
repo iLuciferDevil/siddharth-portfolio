@@ -54,6 +54,31 @@
       "indexnow_result": "not_attempted",
       "error": "Production content update was blocked by the repository write constraint described in reason.",
       "next_action": "On the next content-engine run, safely apply the refresh to the existing URL, replacing the stale 1.5 billion monthly AI Overview usage claim with Google's current 2.5 billion monthly figure, adding Google's 2026 guidance that no special AEO/GEO markup is required, adding the globally available Search Console generative AI performance report, and strengthening the practical measurement and internal-link path."
+    },
+    {
+      "run_at": "2026-12-11T08:58:20+05:30",
+      "run_type": "FRIDAY",
+      "status": "partial",
+      "reason": "Canonical alignment already merged and production READY; independent custom-domain retrieval failed and all Windsor analytics reads blocked by account limit. Publication withheld.",
+      "candidates": [
+        "Diagnosing rising customer acquisition costs: distinct diagnostic intent and commercial fit; evidence and live conversion path not verified.",
+        "Marketing attribution versus incrementality: overlaps existing measurement flagship; differentiation needs verification.",
+        "Lifecycle marketing measurement: plausible cluster extension; evidence and conversion path not verified."
+      ],
+      "title": null,
+      "url": null,
+      "search_intent": null,
+      "topic_cluster": "Growth strategy / measurement",
+      "commit_sha": null,
+      "actions": [
+        "Verified Vercel production Git source and aliases",
+        "Read main sitemap, robots and eight article slugs",
+        "Attempted all three Windsor analytics pulls and live robots, sitemap and apex retrieval"
+      ],
+      "deployment_verification": "READY 1e2bdef5be87546a3ca1c90dc72aeda75065177b; independent custom-domain retrieval failed",
+      "indexnow_result": "not_attempted",
+      "error": "Windsor Free plan allows one account; five connected. Public URL retrieval inaccessible.",
+      "next_action": "Restore analytics access; independently verify rendered canonical and schema, then validate CAC topic evidence and conversion path."
     }
   ]
 }
