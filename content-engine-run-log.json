@@ -79,6 +79,32 @@
       "indexnow_result": "not_attempted",
       "error": "Windsor Free plan allows one account; five connected. Public URL retrieval inaccessible.",
       "next_action": "Restore analytics access; independently verify rendered canonical and schema, then validate CAC topic evidence and conversion path."
+    },
+    {
+      "run_at": "2026-12-16T09:02:00+05:30",
+      "run_type": "WEDNESDAY",
+      "status": "partial",
+      "reason": "Live technical audit completed; schema identity and author byline remediation identified but preview validation not completed.",
+      "candidates": [
+        "Unify Person identifiers in ProfilePage and Article schema",
+        "Remove independent employment implication from article byline",
+        "Landing page conversion diagnostic examples and related links"
+      ],
+      "title": null,
+      "url": "https://www.siddharthbhattacharjee.in/about",
+      "search_intent": "Consulting authority and author entity verification",
+      "topic_cluster": "Technical SEO / entity identity",
+      "commit_sha": null,
+      "actions": [
+        "Verified Vercel project and production Git source",
+        "Fetched live apex, homepage, sitemap, robots, about, AI search, measurement, conversion and diagnostic routes",
+        "Confirmed AI search refresh date 2026-12-11",
+        "Attempted all three Windsor analytics reads"
+      ],
+      "deployment_verification": "READY ec50bc703b867c3c1b0acfb95a27997417f4eb3f; inspected live routes returned 200; apex 308 to www; no new release",
+      "indexnow_result": "not_attempted",
+      "error": "Windsor account quota unchanged; preview validation not completed.",
+      "next_action": "Prepare isolated preview for employer-neutral article byline and consistent Person @id references; inspect rendered schema and links before merging; exclude book purchase changes."
     }
   ]
 }
