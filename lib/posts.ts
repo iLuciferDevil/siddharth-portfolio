@@ -1,6 +1,94 @@
-export type Post={slug:string;title:string;excerpt:string;date:string;updated:string;readTime:string;category:string;leadMagnet:string;tag:string;primaryKeyword:string;secondaryKeywords:string[];questions:string[];sources?:{label:string;href:string}[];relatedSlugs?:string[];content:{type:'h2'|'h3'|'p'|'ul';text:string}[]};
+export type Post={slug:string;title:string;excerpt:string;date:string;updated:string;readTime:string;category:string;leadMagnet:string;hideResourceGate?:boolean;tag:string;primaryKeyword:string;secondaryKeywords:string[];questions:string[];sources?:{label:string;href:string}[];relatedSlugs?:string[];content:{type:'h2'|'h3'|'p'|'ul';text:string}[]};
 
 export const posts:Post[]=[
+{
+ "slug": "why-customer-acquisition-cost-is-rising",
+ "title": "Why your customer acquisition cost is rising (and what to check first)",
+ "excerpt": "Use a worked $20-to-$30 CAC example to tell whether you are paying more for traffic, converting fewer people, or comparing incomplete data.",
+ "date": "2026-12-18",
+ "updated": "2026-12-18",
+ "readTime": "5 min read",
+ "category": "Marketing Measurement",
+ "leadMagnet": "Marketing Strategy Canvas",
+ "hideResourceGate": true,
+ "tag": "Measurement",
+ "primaryKeyword": "why customer acquisition cost is rising",
+ "secondaryKeywords": [
+  "rising CAC",
+  "how to diagnose high customer acquisition cost",
+  "paid media CAC",
+  "conversion lag"
+ ],
+ "questions": [
+  "Why is my customer acquisition cost rising?",
+  "How do I separate click costs from conversion changes?",
+  "What should I check before changing my budget?"
+ ],
+ "sources": [
+  {
+   "label": "Google Ads Help: About conversion lag reporting",
+   "href": "https://support.google.com/google-ads/answer/9347141?hl=en"
+  }
+ ],
+ "relatedSlugs": [
+  "marketing-measurement-framework-business-outcomes",
+  "landing-page-conversion-decision-problem"
+ ],
+ "content": [
+  {
+   "type": "p",
+   "text": "When customer acquisition cost (CAC) rises, first check that both periods use the same costs, count unique first-time paying customers, and give those customers the same amount of time to convert. Then work out whether you paid more for the same traffic, bought a different mix of traffic, or converted fewer people after they arrived. Each problem calls for a different response."
+  },
+  {
+   "type": "h2",
+   "text": "Make the comparison fair before changing budgets"
+  },
+  {
+   "type": "p",
+   "text": "Write the numerator and denominator next to the number. For this example, media CAC is ad spend divided by distinct first-time paying customers attributed to those paid clicks. A blended CAC that includes agency, creative or sales costs is a different measure. Keep cost scope, attribution rules and refund treatment consistent. Use the order system or CRM to check that repeat orders and duplicated purchase events are not counted as new customers."
+  },
+  {
+   "type": "p",
+   "text": "Compare cohorts at the same age. For instance, compare what each weekly group did in its first 14 days if 14 days covers a useful share of your normal purchase lag. Report the number of customers as well as CAC. If the latest cohort is only five days old, label it provisional and give the next read date. Google Ads notes that conversion delays can make recent CPA look inflated."
+  },
+  {
+   "type": "h2",
+   "text": "Work through a $20 to $30 CAC increase"
+  },
+  {
+   "type": "p",
+   "text": "Here is an illustrative comparison, not a client result. In the first mature cohort, 1,000 impressions cost $12. At a 1.5% click-through rate, that is 15 clicks and a $0.80 cost per click. With 4% of clicks becoming first purchases, media CAC is $0.80 ÷ 0.04 = $20."
+  },
+  {
+   "type": "p",
+   "text": "In the second mature cohort, the same 1,000 impressions cost $13.50 and click-through stays at 1.5%, so a click now costs $0.90. At a 3% click-to-first-purchase rate, CAC is $0.90 ÷ 0.03 = $30, up 50%."
+  },
+  {
+   "type": "p",
+   "text": "At the higher $0.90 click cost and the old 4% purchase rate, CAC would be $22.50. That leaves a $7.50 gap between this comparison and the observed $30. Start by investigating the lower purchase rate, not by assuming the landing page is at fault. This calculation holds one input constant. It is not proof of what caused the change."
+  },
+  {
+   "type": "h2",
+   "text": "Pick the first place to look"
+  },
+  {
+   "type": "ul",
+   "text": "Click cost rose but purchase rate held: check whether impressions cost more or whether fewer people clicked. Compare the same campaigns or search themes before rewriting creative or changing bids.; Click cost held but purchase rate fell: check ad clicks against recorded visits, then compare landing page, checkout and first paid orders by device and destination.; Both moved: separate brand from non-brand or prospecting from retargeting. A shift in where you spent can change blended performance even if each segment is steady.; One small segment looks terrible: check how many first-time customers the number represents before drawing a conclusion."
+  },
+  {
+   "type": "h2",
+   "text": "Use this checklist at the next growth review"
+  },
+  {
+   "type": "ul",
+   "text": "Put spend scope, attribution, cohort dates and cohort age next to the reported CAC.; Pull spend, impressions, click-through rate, cost per click, landing sessions and deduplicated first-paid customers from the relevant sources.; Identify the largest comparable gap. Check traffic mix before attributing the change to the website or the ads.; Choose one test. Set an owner, a spending limit, a success measure and the date the cohort will be old enough to read."
+  },
+  {
+   "type": "p",
+   "text": "If the biggest gap is between clicks and recorded visits, fix or verify that measurement before testing checkout. If checkout starts are stable but fewer customers pay, review that step first. The useful output is one decision your team can act on, with a date to see whether it helped."
+  }
+ ]
+},
 {slug:'how-to-build-a-marketing-strategy',title:'How to build a marketing strategy when the real problem is not your channels',excerpt:'A strategy should explain where growth is constrained, which customer decision needs to change, and where the business should place its next few bets.',date:'2026-09-15',updated:'2026-09-15',readTime:'18 min read',category:'Marketing Strategy',leadMagnet:'Marketing Strategy Canvas',tag:'Strategy',primaryKeyword:'marketing strategy',secondaryKeywords:['marketing strategy framework','how to build a marketing strategy','growth strategy','marketing plan'],questions:['What should a marketing strategy include?','How do you know where a marketing problem is actually stuck?','How do you choose marketing priorities?'],content:[
 {type:'p',text:`A surprising number of marketing strategies are not strategies at all. They are inventories: SEO, paid media, social, content, CRM, partnerships, events, influencers, a content calendar and a dashboard of KPIs. Every line may be reasonable. The document can still be strategically weak because it does not explain what matters more than something else.`},
 {type:'p',text:`A business has finite money, attention and execution capacity. A useful marketing strategy therefore has to make choices under constraint. It should tell the leadership team which commercial problem deserves attention, what customer behaviour needs to change, which growth bets are worth funding, and what evidence would cause the team to change direction.`},
