@@ -22,8 +22,8 @@ export default async function PostPage({params}:{params:Promise<{slug:string}>})
   <div className="insight-body">
    {p.content.map((block,i)=>block.type==='h2'?<h2 key={i}>{block.text}</h2>:block.type==='h3'?<h3 key={i}>{block.text}</h3>:block.type==='ul'?<ul key={i}>{block.text.split(';').map(x=><li key={x}>{x}</li>)}</ul>:<p key={i}>{block.text}</p>)}
    {p.sources&&p.sources.length>0&&<section aria-label="Sources"><h2>Sources</h2><ul>{p.sources.map(source=><li key={source.href}><a href={source.href}>{source.label}</a></li>)}</ul></section>}
-   <div className="insight-framework-note"><div className="eyebrow">The working framework</div><h2>Now turn the thinking into a working document.</h2><p>This article gives you the reasoning first. If you want the framework in a format you can use with your team, I can send the <strong>{p.leadMagnet}</strong> to your inbox.</p></div>
-   <ResourceGate slug={resourceSlug} title={p.leadMagnet}/>
+   {!p.hideResourceGate&&<><div className="insight-framework-note"><div className="eyebrow">The working framework</div><h2>Now turn the thinking into a working document.</h2><p>This article gives you the reasoning first. If you want the framework in a format you can use with your team, I can send the <strong>{p.leadMagnet}</strong> to your inbox.</p></div>
+   <ResourceGate slug={resourceSlug} title={p.leadMagnet}/></>}
    {related.length>0&&<section className="insight-related"><div className="eyebrow">Keep reading</div><div>{related.map(r=><Link key={r.slug} href={`/blog/${r.slug}`}><span>{r.category}</span><strong>{r.title}</strong><ArrowUpRight size={15}/></Link>)}</div></section>}
    <section className="insight-end"><div><div className="eyebrow">The next step</div><h2>If the problem is real, it is worth diagnosing properly.</h2></div><div><p>I help founders, business owners and marketing teams work through strategy, positioning, growth and go-to-market problems. No generic retainer pitch. Start with the problem.</p><Link className="button" href="/#booking">Talk about your business <ArrowUpRight size={16}/></Link></div></section>
   </div>
