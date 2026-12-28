@@ -105,6 +105,34 @@
       "indexnow_result": "not_attempted",
       "error": "Windsor account quota unchanged; preview validation not completed.",
       "next_action": "Prepare isolated preview for employer-neutral article byline and consistent Person @id references; inspect rendered schema and links before merging; exclude book purchase changes."
+    },
+    {
+      "run_at": "2026-12-28T03:35:50.032Z",
+      "run_type": "MANUAL_REPAIR",
+      "status": "technical_release_verified",
+      "reason": "Fixed verified employer-neutral article positioning, connected Article/ProfilePage/Book schema to the existing canonical Person ID, and added the existing consulting diagnostic as the direct article CTA. Analytics unavailable but did not block verified release.",
+      "candidates": [
+        "Author entity and byline correction",
+        "Direct consulting conversion path",
+        "Lifecycle flagship deferred to normal editorial workflow"
+      ],
+      "title": null,
+      "url": "https://www.siddharthbhattacharjee.in/blog/why-customer-acquisition-cost-is-rising",
+      "search_intent": "Consulting diagnostic and author identity",
+      "topic_cluster": "Technical SEO / consulting authority",
+      "commit_sha": "4a7eb86f0deb7c8a2f6d11bbb00ecff692eacd42",
+      "actions": [
+        "Verified repo admin/push access, exact production Vercel project and Git source",
+        "Tested actual GSC, GA4 and Bing Windsor retrieval; all blocked by five accounts versus one free",
+        "Updated existing automation in place, same schedule",
+        "Created scoped PR #6, validated matching preview ef8f6fd4612340342241750ab416a0da23d162a9 READY and five rendered routes",
+        "Merged PR #6, verified production READY and www CAC article/about/diagnostic/robots/sitemap HTTP 200",
+        "Preserved article dates; no book purchase changes"
+      ],
+      "deployment_verification": "Preview dpl_7tJsoLBGm5HdwXtcbtV34c3XLTe1 READY; production dpl_GyozvUoLfRbz5fPAN6f2STqgDyfU READY; live article author @id and CTA verified, about ProfilePage and Book author @id verified; 47 sitemap URLs and robots verified",
+      "indexnow_result": "Not attempted: technical template update only; candidate root verification file returned public HTTP 404, so configuration not verified.",
+      "error": "Windsor Free plan blocks all three data retrievals; direct API authorization not established. Actual indexing unverified.",
+      "next_action": "Verify direct read-only API permissions for GSC and GA4 and Bing Webmaster OAuth; configure IndexNow only after public key verification; next editorial run prioritize substantive lifecycle content or conversion article refresh."
     }
   ]
 }
